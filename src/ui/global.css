@@ -1,0 +1,3 @@
+html,body,#root { margin:0; padding:0; height:100%; background:#05060a; font-family:system-ui, Arial, sans-serif; }
+body { color:#ddd; }
+* { box-sizing: border-box; }
